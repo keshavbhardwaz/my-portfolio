@@ -9,7 +9,7 @@ export const resumes = {
       phone: "+91-7404226206",
       email: "keshavbhardwaj1194@gmail.com",
       linkedin: "https://www.linkedin.com/in/keshavbhardwaj/",
-      location: "Panipat, Haryana, India"
+      location: "Hisar, Haryana, India"
     },
     summary: `Results-driven Platform Support Engineer with nearly 5 years of experience in production support, cloud infrastructure (AWS), and incident management. Proven expertise in troubleshooting RESTful APIs, managing containerized applications (Docker, Kubernetes), and building internal automation tools using Python and Bash. Passionate about leveraging SRE principles and ML/AI models to improve platform reliability, resolve complex technical mysteries, and automate workflows for large-scale web applications.`,
     skills: [
@@ -24,7 +24,7 @@ export const resumes = {
         title: "Support Engineer",
         company: "Acquia",
         period: "Dec 2022 – Present",
-        duration: "2+ years",
+        duration: "3.5+ years",
         bullets: [
           "Direct end-to-end resolution of Sev 1/Sev 0 production incidents, acting as the primary escalation point for complex Tier-1 cases and ensuring strict SLA adherence.",
           "Provide advanced troubleshooting and architecture support across the Acquia ecosystem including Drupal, Acquia Search (SearchStax), Site Studio, Acquia DAM, Platform Mail, and Git repositories.",
