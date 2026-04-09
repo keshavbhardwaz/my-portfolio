@@ -1,7 +1,7 @@
 # Keshav Bhardwaj
 ### Platform Support Engineer · 5 Years of Experience
 
-📞 +91-7404226206 · ✉ keshavbhardwaj1194@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/keshavbhardwaj/) · 📍 Panipat, Haryana, India
+📞 +91-7404226206 · ✉ keshavbhardwaj1194@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/keshavbhardwaj/) · 📍 Hisar, Haryana, India
 
 ---
 
