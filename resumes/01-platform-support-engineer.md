@@ -26,7 +26,7 @@ Results-driven Platform Support Engineer with nearly 5 years of experience in pr
 ## Professional Experience
 
 ### Support Engineer — Acquia
-**Dec 2022 – Present** _(2+ Years)_
+**Dec 2022 – Present** _(3.5+ Years)_
 
 - Direct end-to-end resolution of Sev 1/Sev 0 production incidents, acting as the primary escalation point for complex Tier-1 cases and ensuring strict SLA adherence.
 - Provide advanced troubleshooting and architecture support across the Acquia ecosystem, including Drupal, Acquia Search (SearchStax), Site Studio, Acquia DAM, Platform Mail, and Git repositories.
