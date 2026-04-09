@@ -5,8 +5,8 @@ import "./App.css";
 
 const tabs = [
   { id: "support", label: "Platform Support", short: "Support Eng." },
-  { id: "devops", label: "DevOps Engineer", short: "DevOps Eng." },
-  { id: "devopsCareer", label: "Support → DevOps", short: "Career Shift" }
+//  { id: "devops", label: "DevOps Engineer", short: "DevOps Eng." },
+//  { id: "devopsCareer", label: "Support → DevOps", short: "Career Shift" }
 ];
 
 export default function App() {
@@ -42,7 +42,7 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <p>Keshav Bhardwaj · Platform Support & DevOps Engineer · Panipat, India</p>
+        <p>Keshav Bhardwaj · Platform Support & DevOps Engineer · Hisar, India</p>
       </footer>
     </div>
   );
