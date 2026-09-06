@@ -1,6 +1,6 @@
 const journeySteps = [
   {
-    year: "2012-2016",
+    year: "2012–2016",
     title: "Foundation Years",
     company: "Guru Jambheshwar University of Science & Technology",
     description: "Completed Bachelor of Technology in Electronics & Communication Engineering (ECE). Built the technical foundation that would later support my career in platform engineering.",
@@ -10,22 +10,29 @@ const journeySteps = [
     year: "June 2021",
     title: "The Telecom Scale",
     company: "Diksha Technology · Bharti Airtel",
-    description: "Provided database management and infrastructure support for Bharti Airtel's 'My Airtel My Offer (MAMO)' production environment. Executed Linux OS patching, database purging, and server migrations. Managed 24x7 UNIX server monitoring and full incident lifecycle.",
+    description: "Provided database management and infrastructure support for Bharti Airtel's 'My Airtel My Offer (MAMO)' production environment. Executed Linux OS patching, database purging, and server migrations. Managed 24×7 UNIX server monitoring and full incident lifecycle.",
     highlight: "Software Engineer"
   },
   {
     year: "Dec 2022",
-    title: "Enterprise DXP Era",
-    company: "Acquia",
-    description: "Joined as Support Engineer handling Sev 1/Sev 0 production incidents. Advanced troubleshooting across the Acquia ecosystem. Led Tier-1 support team achieving 20% improvement in resolution time through mentoring and process optimization.",
-    highlight: "Support Engineer"
+    title: "Into the DXP World",
+    company: "Acquia · Associate Support Engineer",
+    description: "Diagnosed and reproduced customer issues to deliver effective workarounds and long-term solutions. Supported resolution of DDoS attacks, production outages, and application migrations in live environments. Maintained clear, timely customer communication and contributed to escalation process improvements.",
+    highlight: "Associate Support Engineer"
   },
   {
-    year: "Present",
-    title: "The DevOps Evolution",
-    company: "Continuous Growth",
-    description: "Expanding into Site Reliability Engineering. Building expertise in Docker, Kubernetes, and AWS to bridge application support with modern cloud deployment. Leveraging ML/AI models to improve platform reliability and automate workflows.",
-    highlight: "SRE & DevOps Focus"
+    year: "Dec 2024",
+    title: "Leading the Front Line",
+    company: "Acquia · Support Specialist (Lead T1 Engineer)",
+    description: "Led and mentored the Tier-1 support team, driving SLA adherence through improved incident prioritization and escalation workflows. Delivered technical training on Drupal, cloud, and hosting concepts. Authored knowledge-base articles to boost customer self-service and performed deep RCA on escalations, measurably reducing incident recurrence.",
+    highlight: "Lead T1 Engineer"
+  },
+  {
+    year: "Jan 2026",
+    title: "Owning P0/P1 at Scale",
+    company: "Acquia · DXP Support Engineer",
+    description: "Directing end-to-end resolution of P1/P0 production incidents with deep root-cause analysis. Acting as primary escalation point for Tier-1 cases across Drupal, Acquia Cloud, and DXP tooling (Code Studio, Pipelines, Site Studio). Designed a training initiative for new Tier-1 engineers that measurably improved team performance and customer satisfaction scores.",
+    highlight: "DXP Support Engineer · Present"
   }
 ];
 
